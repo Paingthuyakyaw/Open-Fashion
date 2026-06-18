@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Tenor+Sans&display=swap');
+@import "tailwindcss";
+@import "@heroui/styles";
+
+@theme {
+  --color-secondary: #DD8560;
+  --color-secondary-foreground: #FCFCFC;
+  --color-primary: #A8715A;
+  --color-line: #E0CFBA;
+  --color-label : #555555;
+}
+
+:root,
+.light,
+.default,
+[data-theme="light"],
+[data-theme="default"] {
+  /* Theme Colors (Light Mode) */
+  --accent: oklch(60.03% 0.0780 43.49);
+  --accent-foreground: oklch(99.11% 0 0);
+  --background: oklch(97.02% 0.0000 43.49);
+  --border: oklch(90.00% 0.0000 43.49);
+  --danger: oklch(65.32% 0.2328 0.50);
+  --danger-foreground: oklch(99.11% 0 0);
+  --default: oklch(94.00% 0.0000 43.49);
+  --default-foreground: oklch(21.03% 0.0059 43.49);
+  --field-background: oklch(100.00% 0.0000 43.49);
+  --field-border: transparent;
+  --field-foreground: oklch(21.03% 0.0000 43.49);
+  --field-placeholder: oklch(55.17% 0.0000 43.49);
+  --focus: oklch(60.03% 0.0780 43.49);
+  --foreground: oklch(21.03% 0.0000 43.49);
+  --muted: oklch(55.17% 0.0000 43.49);
+  --overlay: oklch(100.00% 0.0000 43.49);
+  --overlay-foreground: oklch(21.03% 0.0000 43.49);
+  --scrollbar: oklch(87.10% 0.0000 43.49);
+  --segment: oklch(100.00% 0.0000 43.49);
+  --segment-foreground: oklch(21.03% 0.0000 43.49);
+  --separator: oklch(92.00% 0.0000 43.49);
+  --success: oklch(73.29% 0.1935 125.57);
+  --success-foreground: oklch(21.03% 0.0059 125.57);
+  --surface: oklch(100.00% 0.0000 43.49);
+  --surface-foreground: oklch(21.03% 0.0000 43.49);
+  --surface-secondary: oklch(95.24% 0.0000 43.49);
+  --surface-secondary-foreground: oklch(21.03% 0.0000 43.49);
+  --surface-tertiary: oklch(93.73% 0.0000 43.49);
+  --surface-tertiary-foreground: oklch(21.03% 0.0000 43.49);
+  --warning: oklch(78.19% 0.1585 47.09);
+  --warning-foreground: oklch(21.03% 0.0059 47.09);
+  --secondary: #DD8560;
+  --secondary-foreground: #FCFCFC;
+  --primary : #A8715A;
+  --line : #E0CFBA;
+  --label : #555555;
+  /* Border Radius */
+  --radius: 0.125rem;
+  --field-radius: 0.125rem;
+
+  /* Font Family */
+  /* Make sure to load Inter font in your app */
+  --font-sans: var(--font-inter);
+}
+
+.dark,
+[data-theme="dark"] {
+  color-scheme: dark;
+  /* Theme Colors (Dark Mode) */
+  --accent: oklch(60.03% 0.0780 43.49);
+  --accent-foreground: oklch(99.11% 0 0);
+  --background: oklch(12.00% 0.0000 43.49);
+  --border: oklch(28.00% 0.0000 43.49);
+  --danger: oklch(59.40% 0.1967 359.39);
+  --danger-foreground: oklch(99.11% 0 0);
+  --default: oklch(27.40% 0.0000 43.49);
+  --default-foreground: oklch(99.11% 0 0);
+  --field-background: oklch(21.03% 0.0000 43.49);
+  --field-border: transparent;
+  --field-foreground: oklch(99.11% 0.0000 43.49);
+  --field-placeholder: oklch(70.50% 0.0000 43.49);
+  --focus: oklch(60.03% 0.0780 43.49);
+  --foreground: oklch(99.11% 0.0000 43.49);
+  --muted: oklch(70.50% 0.0000 43.49);
+  --overlay: oklch(21.03% 0.0000 43.49);
+  --overlay-foreground: oklch(99.11% 0.0000 43.49);
+  --scrollbar: oklch(70.50% 0.0000 43.49);
+  --segment: oklch(39.64% 0.0000 43.49);
+  --segment-foreground: oklch(99.11% 0.0000 43.49);
+  --separator: oklch(25.00% 0.0000 43.49);
+  --success: oklch(73.29% 0.1935 125.57);
+  --success-foreground: oklch(21.03% 0.0059 125.57);
+  --surface: oklch(21.03% 0.0000 43.49);
+  --surface-foreground: oklch(99.11% 0.0000 43.49);
+  --surface-secondary: oklch(25.70% 0.0000 43.49);
+  --surface-secondary-foreground: oklch(99.11% 0.0000 43.49);
+  --surface-tertiary: oklch(27.21% 0.0000 43.49);
+  --surface-tertiary-foreground: oklch(99.11% 0.0000 43.49);
+  --warning: oklch(82.03% 0.1388 51.10);
+  --warning-foreground: oklch(21.03% 0.0059 51.10);
+  --secondary: #DD8560;
+  --primary : #A8715A;
+  --line : #E0CFBA;
+  --secondary-foreground: #FCFCFC;
+  --line : #E0CFBA;
+  --label : #555555;
+}
+
+
+*{
+    font-family: "Tenor Sans", sans-serif !important;
+}
