@@ -5,6 +5,8 @@ import Image from "next/image"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import gsap from "gsap"
+import { IconSearch } from "@heroui/react"
+import {Handbag} from "lucide-react"
 
 const navItems = [
   { href: "/", label: "Home", exact: true },
@@ -88,16 +90,36 @@ function NavLink({
 
 const Navbar = () => {
   return (
-    <div className="container mx-auto flex items-center justify-between py-3">
-      <h1>
+   <div>
+     <div className="container hidden  mx-auto md:flex items-center justify-between py-3">
+      <h1 className=" hidden md:block">
         <Image src="/Logo.png" alt="logo" width={70} height={70} />
       </h1>
-      <nav className="flex items-center gap-8">
+      <nav className=" hidden md:flex items-center gap-8">
         {navItems.map((item) => (
           <NavLink key={item.label} {...item} />
         ))}
-      </nav>
+      </nav>  
     </div>
+
+        {/* mobile */}
+    <div className=" px-4 py-3 flex md:hidden justify-between  items-center " >
+      <div>
+        <Image src="/menu.png" alt="logo" width={25} height={25} />
+      </div>
+
+      <div>
+        <Image src="/Logo.png" alt="logo" width={70} height={70} />
+      </div>
+
+      <div className=" flex items-center gap-4 ">
+      <IconSearch className=" size-5 "/>
+      <Handbag className=" size-5 "/>
+      </div>
+
+    </div>
+    
+   </div>
   )
 }
 

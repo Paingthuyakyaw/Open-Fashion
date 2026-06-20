@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Tenor+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Tenor+Sans&display=swap');
 @import "tailwindcss";
 @import "@heroui/styles";
 
@@ -107,4 +107,8 @@
 
 *{
     font-family: "Tenor Sans", sans-serif !important;
+}
+
+h1,h2,h3,h4,h5,h6{
+  font-family: "Bodoni Moda", serif !important;
 }

@@ -1,9 +1,11 @@
 import HeroSection from "./components/hero-section"
+import NewArrivalSection from "./components/new-arrival-section"
 
 const Home = () => {
   return (
-    <div className=" mt-5">
+    <div className="">
     <HeroSection/>
+    <NewArrivalSection/>
     </div>
   )
 }
